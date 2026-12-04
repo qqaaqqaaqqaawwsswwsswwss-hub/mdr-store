@@ -1,0 +1,12 @@
+/* TEAM */
+Site: MDR Store
+Location: Baghdad, Iraq
+Language: Arabic
+Contact: (متجر MDR)
+
+/* SITE */
+Last update: 2026-12-04
+Language: Arabic (ar)
+Doctype: HTML5
+Standards: W3C HTML5, Schema.org, sitemaps.org, RSS 2.0, Atom 1.0
+Software: Custom static generator (Python)
