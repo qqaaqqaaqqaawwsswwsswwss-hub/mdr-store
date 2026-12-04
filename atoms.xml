@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>متجر MDR — المنصة العربية الأولى لتحميل التطبيقات والألعاب</title>
+  <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/atoms.xml" rel="self"/>
+  <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/"/>
+  <updated>2026-12-04T12:00:00Z</updated>
+  <id>tag:mdr-store,2026:mdr-store</id>
+  <author><name>MDR Store</name></author>
+  <entry>
+    <title>MDR Links 1.1.0</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/mdr-links.html"/>
+    <id>tag:mdr-store,2026:app/mdr-links</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>تطبيق MDR Links — بوابة روابط ذكية تجمع الروابط المهمة في مكان واحد بواجهة عربية سريعة وخفيفة.</summary>
+  </entry>
+  <entry>
+    <title>إكسل بالعربي 1.2</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/iksl-balarby.html"/>
+    <id>tag:mdr-store,2026:app/iksl-balarby</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>تعلّم مايكروسوفت إكسل بالعربية خطوة بخطوة — دروس مبسطة وأمثلة عملية للدوال والجداول المحورية والتنسيق الشرطي، مناسبة للمبتدئين تماماً.</summary>
+  </entry>
+  <entry>
+    <title>دفتر البيت 1.0.0</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/dftr-albyt.html"/>
+    <id>tag:mdr-store,2026:app/dftr-albyt</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>دفتر البيت — تطبيق إدارة شؤون المنزل والمصروفات اليومية بواجهة عربية أنيقة. سجّل مصاريفك، تابع ميزانيتك، ونظّم فواتير المنزل في مكان واحد.</summary>
+  </entry>
+  <entry>
+    <title>دليل الإسعاف 1.0.0</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/dlyl-alisaaf.html"/>
+    <id>tag:mdr-store,2026:app/dlyl-alisaaf</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>دليل الإسعافات الأولية بالعربية — خطوات مصوّرة ومبسطة للتعامل مع الحالات الطارئة: الاختناق، النزيف، الحروق، الإنعاش القلبي الرئوي، وغيرها. معرفة قد تنقذ حياة.</summary>
+  </entry>
+  <entry>
+    <title>شاحنة البضائع الوعرة 1.0.0</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/shahna-albdaya-alwara.html"/>
+    <id>tag:mdr-store,2026:app/shahna-albdaya-alwara</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>لعبة شاحنة فيزيائية عربية مسلية — قُد شاحنة النقل بين التلال الوعرة، اجمع البضائع والعملات، وطوّر شاحنتك. تعمل بلا إنترنت وحجمها صغير جداً (168 KB فقط).</summary>
+  </entry>
+  <entry>
+    <title>كاشير سوبرماركت 1.2</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/kashyr-swbrmarkt.html"/>
+    <id>tag:mdr-store,2026:app/kashyr-swbrmarkt</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>نظام كاشير سوبرماركت كامل بالعربية — إدارة المبيعات والمخزون والفواتير، دعم الباركود، وتقارير يومية. مثالي للمتاجر الصغيرة والمحلات.</summary>
+  </entry>
+  <entry>
+    <title>كاشير مطاعم 1.2</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/kashyr-mtaam.html"/>
+    <id>tag:mdr-store,2026:app/kashyr-mtaam</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>نظام كاشير مطاعم عربي — إدارة الطلبات والطاولات، طباعة الفواتير للمطبخ، متابعة المبيعات وتقارير تفصيلية. حل متكامل للكافيهات والمطاعم الصغيرة.</summary>
+  </entry>
+  <entry>
+    <title>مطبخي 1.2</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/mtbkhy.html"/>
+    <id>tag:mdr-store,2026:app/mtbkhy</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>مطبخي — تطبيق وصفات عربية شهية بالخطوات المفصّلة والمقادير الدقيقة. من الأكلات الشعبية إلى الأطباق العصرية، جاهز للطبخ في مطبخك.</summary>
+  </entry>
+  <entry>
+    <title>مفكرة الأدوية 1.0.0</title>
+    <link href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/app/mfkra-aladwya.html"/>
+    <id>tag:mdr-store,2026:app/mfkra-aladwya</id>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <summary>مفكرة الأدوية — نظّم أدويتك وتذكّر مواعيد الجرعات عبر تنبيهات دقيقة. تابع الحبوب المتناولة، تاريخ الانتهاء، ومواعيد الطبيب — كل ذلك في مكان واحد آمن.</summary>
+  </entry>
+</feed>
