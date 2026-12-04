@@ -1,0 +1,3 @@
+Contact: https://github.com/qqaaqqaaqqaawwsswwsswwss-hub/mdr-store
+Preferred-Languages: ar, en
+Canonical: /mdr-store/.well-known/security.txt
