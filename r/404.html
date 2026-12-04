@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جارٍ التحويل…</title>
+<style>
+body{margin:0;height:100vh;display:grid;place-items:center;background:#070b14;color:#e8eefc;
+  font-family:system-ui,-apple-system,Tahoma,sans-serif;text-align:center;padding:24px}
+.box{max-width:380px}
+.logo{width:64px;height:64px;border-radius:20px;margin:0 auto 20px;display:grid;place-items:center;
+  background:linear-gradient(145deg,#22c55e,#0ea5e9);box-shadow:0 12px 30px -10px #22c55e}
+h2{margin:0 0 8px;font-size:20px}p{color:#94a3b8;font-size:14px;margin:0 0 20px;line-height:1.6}
+a{display:inline-block;padding:13px 26px;border-radius:12px;background:#22c55e;color:#04220f;
+  font-weight:800;text-decoration:none;font-size:14px}
+.spin{width:26px;height:26px;border:3px solid #1e293b;border-top-color:#22c55e;border-radius:50%;
+  margin:0 auto 20px;animation:s .8s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+.err{color:#f43f5e}
+</style></head>
+<body><div class="box">
+<div class="logo"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#04220f" stroke-width="2.4" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4L11.5 6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.5-1.4"/></svg></div>
+<div class="spin" id="spin"></div>
+<h2 id="ttl">جارٍ التحويل…</h2>
+<p id="msg">يتم توجيهك إلى الوجهة الآن</p>
+<a id="go" href="#" style="display:none">متابعة يدوياً</a>
+</div>
+<script>
+(function(){
+  // استخرج الكود من المسار: /mdr-store/r/<code>
+  var parts = location.pathname.split('/').filter(Boolean);
+  var i = parts.indexOf('r');
+  var code = i >= 0 ? parts[i+1] : '';
+  var key = 'mdr:links:' + code;
+
+  function show(title, msg, url){
+    document.getElementById('spin').style.display = 'none';
+    document.getElementById('ttl').textContent = title;
+    document.getElementById('msg').textContent = msg;
+    if (url) { var g=document.getElementById('go'); g.href=url; g.style.display='inline-block'; g.textContent='افتح الرابط'; }
+    else document.getElementById('ttl').className = 'err';
+  }
+
+  if (!code) { show('رابط غير صالح', 'لم يتم تحديد كود الرابط', null); return; }
+
+  // ابحث في localStorage (إن وُجد الرابط على نفس الجهاز)
+  var data = null;
+  try { data = localStorage.getItem(key); } catch(e){}
+  if (!data) { try { data = localStorage.getItem('mdr:engine:v1'); } catch(e){} }
+
+  // نحاول قراءة الروابط من localStorage للمحرك الكامل
+  var target = null;
+  try {
+    var db = JSON.parse(localStorage.getItem('mdr:engine:v1') || 'null');
+    if (db && db.links) {
+      var link = db.links.find(function(l){ return l.code === code; });
+      if (link) target = link.url;
+    }
+    if (!target) {
+      var raw = localStorage.getItem(key);
+      if (raw) { try { target = JSON.parse(raw).url; } catch(e) { target = raw; } }
+    }
+  } catch(e){}
+
+  if (target) {
+    setTimeout(function(){ location.replace(target); }, 400);
+    show('جارٍ التحويل…', 'الوجهة: ' + target.slice(0, 60), target);
+  } else {
+    show('الرابط غير موجود على هذا الجهاز',
+         'الروابط المختصرة في تطبيق MDR Links محفوظة محلياً على جهازك فقط (يعمل التطبيق بلا إنترنت). ' +
+         'افتح الرابط من نفس الجهاز الذي أنشأته فيه، أو استخدم رابطاً مباشراً بدلاً من ذلك.', null);
+  }
+})();
+</script>
+</body></html>
