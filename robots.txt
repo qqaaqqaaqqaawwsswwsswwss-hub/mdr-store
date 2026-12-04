@@ -1,0 +1,341 @@
+# robots.txt — متجر MDR | MDR Store
+# المنصة العربية الأولى لتحميل التطبيقات والألعاب
+# جميع محركات البحث مسموح لها بالزحف الكامل، بما فيها غير المعترف بها.
+
+User-agent: *
+Allow: /
+Disallow: /mdr-store/index-old.html
+Disallow: /mdr-store/moved.html
+Disallow: /mdr-store/store-site/
+Disallow: /mdr-store/mdr-links-cf/
+Disallow: /mdr-store/scripts/
+Disallow: /mdr-store/store-automation/
+Disallow: /mdr-store/r/404.html
+
+# === محركات البحث الرئيسية (تصريح صريح لكل منها) ===
+User-agent: 360Spider
+Allow: /
+
+User-agent: AdIdxBot
+Allow: /
+
+User-agent: AdsBot
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Baiduspider-image
+Allow: /
+
+User-agent: Baiduspider-news
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: ByteDance
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Chrome-Lighthouse
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Cliqzbot
+Allow: /
+
+User-agent: Discordbot
+Allow: /
+
+User-agent: DotBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckDuckBot-Https
+Allow: /
+
+User-agent: Exabot
+Allow: /
+
+User-agent: Exabot-Images
+Allow: /
+
+User-agent: FeedBurner
+Allow: /
+
+User-agent: FeedFetcher-Google
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Gigabot
+Allow: /
+
+User-agent: Google Favicon
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-InspectionTool
+Allow: /
+
+User-agent: Google-PageSpeed-Insights
+Allow: /
+
+User-agent: Google-Structured-Data-Testing-Tool
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: GrapeshotCrawler
+Allow: /
+
+User-agent: HTTPMon
+Allow: /
+
+User-agent: HaoSouSpider
+Allow: /
+
+User-agent: Heritrix
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+User-agent: MSNBot-Media
+Allow: /
+
+User-agent: Mediapartners
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: MojeekBot
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Nutch
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: PetalBot-Image
+Allow: /
+
+User-agent: Pinterest
+Allow: /
+
+User-agent: Qwantbot
+Allow: /
+
+User-agent: Qwantify
+Allow: /
+
+User-agent: SEOkicks
+Allow: /
+
+User-agent: ScoutJet
+Allow: /
+
+User-agent: Screaming Frog SEO Spider
+Allow: /
+
+User-agent: Scrubby
+Allow: /
+
+User-agent: SearchmetricsBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: SeznamHomepageCrawler
+Allow: /
+
+User-agent: Siteimprove
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Sogou Pic Spider
+Allow: /
+
+User-agent: Sogou inst spider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Sosospider
+Allow: /
+
+User-agent: Startpage
+Allow: /
+
+User-agent: Storebot-Google
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Teoma
+Allow: /
+
+User-agent: Timpibot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: Validator.nu
+Allow: /
+
+User-agent: W3C_Validator
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: Wotbox
+Allow: /
+
+User-agent: YaCy
+Allow: /
+
+User-agent: Yahoo! Slurp China
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: YandexImages
+Allow: /
+
+User-agent: YandexMobileBot
+Allow: /
+
+User-agent: YandexVideo
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: ZoomBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: coccocbot
+Allow: /
+
+User-agent: coccocbot-image
+Allow: /
+
+User-agent: coccocbot-web
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: ia_archiver
+Allow: /
+
+User-agent: img2dataset
+Allow: /
+
+User-agent: linkdexbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: msnbot-media
+Allow: /
+
+User-agent: redditbot
+Allow: /
+
+User-agent: rogerbot
+Allow: /
+
+Sitemap: https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/sitemap.xml
+Sitemap: https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/sitemap-apps.xml
+Sitemap: https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/sitemap-images.xml
+# Host (Yandex)
+Host: qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store
