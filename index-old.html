@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تم نقل متجر MDR إلى عنوانه الجديد</title>
+<meta name="description" content="متجر MDR انتقل إلى عنوان جديد. اضغط الرابط للانتقال فوراً إلى المنصة العربية الأولى لتحميل التطبيقات والألعاب.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#070d19">
+<meta http-equiv="refresh" content="9; url=https://script.google.com/macros/s/AKfycbwzrBXZTBPwR6xcxDShS4m-ksDo27AqRRTwuQhcNbuNtPHgnp9mx8TwCRGDu-td5KEQGw/exec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300c48c'/%3E%3Ctext x='32' y='45' font-size='36' font-family='Arial' font-weight='bold' fill='%23052b21' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#071022; --ink2:#0c1a30; --card:rgba(255,255,255,.055); --line:rgba(255,255,255,.12);
+  --txt:#f2f7ff; --muted:#9db0cc; --green:#00c48c; --blue:#3d8bff; --amber:#ffb020;
+  --shadow:0 30px 70px -30px rgba(0,0,0,.85);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{
+  font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  background:
+    radial-gradient(1100px 620px at 88% -12%, rgba(0,196,140,.22), transparent 62%),
+    radial-gradient(900px 560px at 6% 4%, rgba(61,139,255,.20), transparent 60%),
+    linear-gradient(168deg,#071022 0%,#0a1830 46%,#050b16 100%);
+  color:var(--txt); display:grid; place-items:center; padding:26px 18px 40px;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+.grid-lines{position:fixed;inset:0;pointer-events:none;opacity:.42;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:58px 58px;
+  mask-image:radial-gradient(900px 620px at 50% 0%,#000 25%,transparent 78%);
+  -webkit-mask-image:radial-gradient(900px 620px at 50% 0%,#000 25%,transparent 78%);
+}
+.wrap{width:100%;max-width:940px;position:relative;z-index:2}
+.brand{display:flex;justify-content:center;align-items:center;gap:11px;margin-bottom:22px}
+.mark{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:900;font-size:1.35rem;color:#04231a;
+  background:linear-gradient(140deg,#00e0a1,#00a37a);box-shadow:0 14px 30px -12px rgba(0,196,140,.9)}
+.brand-name{font-size:1.3rem;font-weight:900;letter-spacing:.5px}
+.brand-name small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.4px}
+.badge-play{background:linear-gradient(135deg,#3d8bff,#00c48c);color:#04121f;font-size:.6rem;font-weight:900;
+  padding:4px 9px;border-radius:7px;letter-spacing:1px}
+
+.card{
+  background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.035));
+  border:1px solid var(--line); border-radius:28px; box-shadow:var(--shadow);
+  padding:clamp(22px,4vw,42px); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  text-align:center; position:relative; overflow:hidden;
+}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--green),var(--blue),transparent)}
+.pill-moved{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;color:#8ff0cd;
+  background:rgba(0,196,140,.13);border:1px solid rgba(0,196,140,.34);padding:7px 15px;border-radius:999px;margin-bottom:18px}
+.pill-moved .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(0,196,140,.2);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+h1{font-size:clamp(1.5rem,4.4vw,2.5rem);line-height:1.35;font-weight:900;margin-bottom:12px}
+h1 span{background:linear-gradient(100deg,#00e0a1,#4fa3ff 60%,#8fd3ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(.93rem,2.2vw,1.05rem);line-height:1.95;max-width:620px;margin:0 auto 22px}
+.url-box{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;
+  background:rgba(4,12,24,.62);border:1px dashed rgba(255,255,255,.22);border-radius:16px;
+  padding:12px 14px;margin-bottom:22px;
+}
+.url-txt{direction:ltr;text-align:left;font-size:.76rem;color:#8fb4e8;word-break:break-all;flex:1 1 320px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;line-height:1.7}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;
+  font-family:inherit;font-size:clamp(.95rem,2.3vw,1.08rem);font-weight:900;border-radius:999px;
+  padding:16px 34px;text-decoration:none;transition:transform .16s,filter .16s,box-shadow .16s;-webkit-tap-highlight-color:transparent}
+.btn-main{background:linear-gradient(135deg,#00e0a1,#00b184);color:#03231a;width:100%;max-width:430px;
+  box-shadow:0 18px 40px -16px rgba(0,196,140,.95)}
+.btn-main:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.btn-main:active{transform:translateY(0)}
+.btn-main svg{width:21px;height:21px;flex:none}
+.btn-ghost{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--txt);padding:13px 22px;font-size:.88rem}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn-ghost svg{width:17px;height:17px;flex:none}
+.cta-row{display:flex;flex-direction:column;align-items:center;gap:12px}
+.sub-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.countdown{font-size:.82rem;color:var(--muted);margin-top:14px;line-height:1.8}
+.countdown b{color:var(--green);font-variant-numeric:tabular-nums}
+.bar{height:4px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;max-width:300px;margin:10px auto 0}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--green),var(--blue));
+  animation:fill 9s linear forwards}
+@keyframes fill{to{width:100%}}
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.16),transparent);margin:26px 0}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;text-align:right}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 15px;display:flex;gap:11px;align-items:flex-start}
+.feat .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;
+  background:rgba(0,196,140,.15);color:#5fe6bb;font-size:1rem}
+.feat b{display:block;font-size:.85rem;margin-bottom:2px}
+.feat small{color:var(--muted);font-size:.73rem;line-height:1.6}
+.qr-sec{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;text-align:right}
+.qr-box{background:#fff;border-radius:18px;padding:9px;box-shadow:0 16px 36px -18px rgba(0,0,0,.9);flex:none}
+.qr-box img{display:block;width:120px;height:120px;border-radius:10px}
+.qr-txt b{display:block;font-size:.95rem;margin-bottom:5px}
+.qr-txt p{color:var(--muted);font-size:.8rem;line-height:1.8;max-width:280px}
+.foot{text-align:center;color:#63799b;font-size:.72rem;margin-top:20px;line-height:1.9}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);opacity:0;pointer-events:none;
+  background:#0f2036;border:1px solid var(--line);color:var(--txt);padding:12px 20px;border-radius:999px;
+  font-size:.85rem;font-weight:700;box-shadow:0 18px 40px -18px #000;transition:.25s;z-index:99}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){
+  .btn{padding:15px 26px}
+  .url-box{padding:10px}
+  .qr-txt p{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .bar i{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="grid-lines"></div>
+
+<div class="wrap">
+  <div class="brand">
+    <div class="mark">M</div>
+    <div class="brand-name">متجر MDR <small>المنصة العربية للتطبيقات والألعاب</small></div>
+    <span class="badge-play">PLAY</span>
+  </div>
+
+  <main class="card">
+    <span class="pill-moved"><span class="dot"></span> تم نقل الموقع إلى عنوان جديد</span>
+
+    <h1>المتجر صار <span>أسرع وأحلى</span><br>وانتقل لعنوانه الجديد</h1>
+
+    <p class="lead">
+      انتقلت منصة <b>متجر MDR</b> بالكامل إلى عنوان جديد أكثر سرعة وأماناً.
+      كل التطبيقات والألعاب موجودة هناك مع تحميل مباشر وبدون إعلانات — اضغط الزر للانتقال فوراً،
+      أو حدّث علاماتك المحفوظة (Bookmarks) بالرابط الجديد.
+    </p>
+
+    <div class="url-box">
+      <span class="url-txt" id="newUrl">https://script.google.com/macros/s/AKfycbwzrBXZTBPwR6xcxDShS4m-ksDo27AqRRTwuQhcNbuNtPHgnp9mx8TwCRGDu-td5KEQGw/exec</span>
+      <button class="btn btn-ghost" type="button" id="copyBtn" aria-label="نسخ الرابط الجديد">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+        <span>نسخ</span>
+      </button>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-main" id="goBtn" href="https://script.google.com/macros/s/AKfycbwzrBXZTBPwR6xcxDShS4m-ksDo27AqRRTwuQhcNbuNtPHgnp9mx8TwCRGDu-td5KEQGw/exec" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/><path d="M3 5v14"/></svg>
+        <span>الانتقال إلى المتجر الجديد</span>
+      </a>
+
+      <div class="sub-actions">
+        <button class="btn btn-ghost" type="button" id="shareBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4"/><path d="m15.4 6.5-6.8 4"/></svg>
+          <span>مشاركة الرابط</span>
+        </button>
+        <a class="btn btn-ghost" href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>نسخة احتياطية (GitHub)</span>
+        </a>
+      </div>
+
+      <p class="countdown">سيتم تحويلك تلقائياً بعد <b id="cd">9</b> ثوانٍ…</p>
+      <div class="bar"><i></i></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="features">
+      <div class="feat"><span class="ic">⚡</span><div><b>تحميل مباشر فوري</b><small>بدون صفحات انتظار ولا إعلانات</small></div></div>
+      <div class="feat"><span class="ic">🔒</span><div><b>آمن وبدون بيانات</b><small>يعمل بدون إنترنت وعلى جهازك</small></div></div>
+      <div class="feat"><span class="ic">🔄</span><div><b>تحديث تلقائي</b><small>أي إصدار جديد يظهر لحظياً</small></div></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="qr-sec">
+      <div class="qr-box"><img id="qrImg" alt="رمز QR للرابط الجديد" src="data:image/png;base64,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"></div>
+      <div class="qr-txt">
+        <b>امسح الرمز بكاميرا جوالك</b>
+        <p>افتح كاميرا هاتفك ووجّهها نحو الرمز لتنتقل مباشرة إلى المتجر الجديد، أو صوّر الشاشة وشاركها مع أصدقائك.</p>
+      </div>
+    </div>
+  </main>
+
+  <p class="foot">
+    © متجر MDR — جميع الحقوق محفوظة<br>
+    إذا لم يعمل التحويل التلقائي، اضغط زر «الانتقال إلى المتجر الجديد» بالأعلى.
+  </p>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function () {
+  var NEW_URL = document.getElementById('goBtn').getAttribute('href');
+  var toastEl = document.getElementById('toast');
+  var timer = null;
+
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(timer);
+    timer = setTimeout(function () { toastEl.classList.remove('on'); }, 2600);
+  }
+
+  function copy(text) {
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta); return ok;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }, fallback);
+    }
+    return Promise.resolve(fallback());
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    copy(NEW_URL).then(function (ok) { toast(ok ? 'تم نسخ الرابط الجديد ✓' : 'تعذّر النسخ — انسخه يدوياً'); });
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: 'متجر MDR — العنوان الجديد', text: 'انتقل متجر MDR إلى عنوان جديد:', url: NEW_URL })
+        .catch(function () {});
+    } else {
+      copy(NEW_URL).then(function (ok) { toast(ok ? 'تم نسخ الرابط للمشاركة ✓' : 'تعذّر النسخ'); });
+    }
+  });
+
+  // عدّاد تنازلي متزامن مع التحويل التلقائي (9 ثوانٍ)
+  var n = 9, cd = document.getElementById('cd');
+  var iv = setInterval(function () {
+    n -= 1;
+    if (n < 0) { clearInterval(iv); return; }
+    cd.textContent = String(n);
+  }, 1000);
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) clearInterval(iv);
+  });
+})();
+</script>
+</body>
+</html>
