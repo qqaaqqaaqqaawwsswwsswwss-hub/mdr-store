@@ -1,0 +1,296 @@
+# robots.txt — متجر MDR (Cloudflare Pages)
+# جميع محركات البحث مسموح لها بالزحف الكامل
+
+User-agent: *
+Allow: /
+Disallow: /store-site/
+Disallow: /mdr-links-cf/
+Disallow: /scripts/
+Disallow: /store-automation/
+
+User-agent: *
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: AdIdxBot
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Chrome-Lighthouse
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Cliqzbot
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+User-agent: Discordbot
+Allow: /
+
+User-agent: DotBot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckDuckBot-Https
+Allow: /
+
+User-agent: Exabot
+Allow: /
+
+User-agent: FeedFetcher-Google
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Gigabot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-InspectionTool
+Allow: /
+
+User-agent: Google-PageSpeed-Insights
+Allow: /
+
+User-agent: Google-Structured-Data-Testing-Tool
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: GrapeshotCrawler
+Allow: /
+
+User-agent: Heritrix
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+User-agent: MSNBot-Media
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: MojeekBot
+Allow: /
+
+User-agent: NaverBot
+Allow: /
+
+User-agent: Neevabot
+Allow: /
+
+User-agent: Nutch
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: PetalBot-Image
+Allow: /
+
+User-agent: Pinterest
+Allow: /
+
+User-agent: Presearch
+Allow: /
+
+User-agent: Qwantify
+Allow: /
+
+User-agent: Right Dao
+Allow: /
+
+User-agent: SEOkicks
+Allow: /
+
+User-agent: Screaming Frog SEO Spider
+Allow: /
+
+User-agent: Scrubby
+Allow: /
+
+User-agent: SearchmetricsBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: SeznamHomepageCrawler
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Sogou Pic Spider
+Allow: /
+
+User-agent: Sogou inst spider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Sosospider
+Allow: /
+
+User-agent: Startpage
+Allow: /
+
+User-agent: Storebot-Google
+Allow: /
+
+User-agent: Stract
+Allow: /
+
+User-agent: Synapse
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Teoma
+Allow: /
+
+User-agent: Timpibot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: Validator.nu
+Allow: /
+
+User-agent: W3C_Validator
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: Wiby
+Allow: /
+
+User-agent: Wotbox
+Allow: /
+
+User-agent: YaCy
+Allow: /
+
+User-agent: Yahoo! Slurp China
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: YandexImages
+Allow: /
+
+User-agent: YandexMobileBot
+Allow: /
+
+User-agent: YandexVideo
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: archive.org_bot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: coccocbot
+Allow: /
+
+User-agent: coccocbot-image
+Allow: /
+
+User-agent: coccocbot-web
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: ia_archiver
+Allow: /
+
+User-agent: linkdexbot
+Allow: /
+
+User-agent: redditbot
+Allow: /
+
+User-agent: rogerbot
+Allow: /
+
+Sitemap: https://mdr-store.pages.dev/sitemap.xml
+Sitemap: https://mdr-store.pages.dev/sitemap-apps.xml
+Sitemap: https://mdr-store.pages.dev/sitemap-images.xml
+Host: mdr-store.pages.dev
