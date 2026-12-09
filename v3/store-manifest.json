@@ -89,7 +89,8 @@
    "version": "1.0",
    "category": "life",
    "minSdk": 21,
-   "description": "سجّل من له ومن عليه في ثوانٍ — مجموع تلقائي، بحث فوري، ويعمل بلا إنترنت."
+   "description": "سجّل من له ومن عليه في ثوانٍ — مجموع تلقائي، بحث فوري، ويعمل بلا إنترنت.",
+   "sha256": "029c7ecd3ea62e2b3faa48c31df51c3847dd03c8d1b4fdf7370282b542fe779c"
   },
   {
    "id": "1qco3dRMFeNE9NpBUDJq9nKWMmA04Qhas",
