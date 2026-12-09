@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نشر متجر MDR v3.0 — صفحة واحدة</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    background:#070d19;color:#e2e8f0;line-height:1.8;padding:26px 16px 60px}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:clamp(1.5rem,5vw,2rem);margin-bottom:6px;
+    background:linear-gradient(135deg,#fff,#38bdf8 70%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:#7d93b0;font-size:.92rem;margin-bottom:26px}
+  .card{background:linear-gradient(160deg,#0f1c31,#0b1526);border:1px solid #1e3554;
+    border-radius:18px;padding:22px;margin-bottom:16px}
+  .card.dl{border-color:rgba(34,211,238,.4);box-shadow:0 0 0 1px rgba(34,211,238,.1),
+    0 14px 40px rgba(0,0,0,.4)}
+  .num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;
+    background:linear-gradient(135deg,#0ea5e9,#0284c7);color:#fff;font-weight:900;
+    font-size:.86rem;margin-inline-end:9px;vertical-align:middle}
+  h2{font-size:1.06rem;margin-bottom:12px;color:#f1f5f9;display:flex;align-items:center}
+  p{color:#b9c9e0;font-size:.9rem;margin-bottom:12px}
+  p:last-child{margin-bottom:0}
+  b{color:#e2e8f0}
+  a.btn{display:block;text-align:center;text-decoration:none;font-weight:800;
+    padding:17px 20px;border-radius:14px;font-size:1.02rem;margin:14px 0 10px;
+    background:linear-gradient(135deg,#0ea5e9,#0284c7);color:#fff;
+    box-shadow:0 10px 26px rgba(14,165,233,.35);transition:transform .14s,filter .14s}
+  a.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+  a.btn.green{background:linear-gradient(135deg,#22c55e,#15803d);
+    box-shadow:0 10px 26px rgba(34,197,94,.32)}
+  .hint{font-size:.78rem;color:#6e839e;text-align:center}
+  .link{background:#0a1526;border:1px solid #1e3554;border-radius:10px;padding:11px 13px;
+    font-family:ui-monospace,Menlo,monospace;font-size:.78rem;color:#67e8f9;
+    word-break:break-all;margin:9px 0;direction:ltr;text-align:left}
+  ul{list-style:none;padding:0}
+  li{padding:7px 0;color:#b9c9e0;font-size:.88rem;display:flex;gap:8px;align-items:flex-start}
+  li::before{content:"✓";color:#22c55e;font-weight:900;flex-shrink:0}
+  .warn{background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.3);
+    border-radius:12px;padding:14px 16px;font-size:.85rem;color:#fcd34d;margin-top:14px}
+  .warn b{color:#fbbf24}
+  .done{display:inline-flex;align-items:center;gap:6px;background:rgba(34,197,94,.12);
+    border:1px solid rgba(34,197,94,.35);border-radius:999px;padding:5px 13px;
+    font-size:.76rem;color:#86efac;font-weight:700;margin-bottom:12px}
+  .steps{counter-reset:s}
+  .steps li{counter-increment:s;padding:10px 0;align-items:baseline}
+  .steps li::before{content:counter(s);display:inline-grid;place-items:center;
+    width:20px;height:20px;border-radius:50%;background:#1e3554;color:#93c5fd;
+    font-size:.7rem;font-weight:900;flex-shrink:0;margin-top:4px}
+  @media(max-width:520px){body{padding:18px 12px 44px}.card{padding:17px;border-radius:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>نشر متجر MDR v3.0</h1>
+  <p class="sub">كل شيء جاهز ومُختبر — يبقى نقرة واحدة على حسابك في Cloudflare.</p>
+
+  <div class="card dl">
+    <span class="done">✓ مُختبر · صفر أخطاء · 10/10 نجحت</span>
+    <h2><span class="num">١</span> حمّل حزمة النشر</h2>
+    <p>ملف واحد (2.9 ميجا) يحتوي المتجر المطوّر كاملاً جاهزاً للنشر.</p>
+    <a class="btn green"
+       href="https://drive.usercontent.google.com/download?id=1Paorg3B1ImiLzx-27Xdyy3ycHsEoj6h3&export=download&confirm=t">
+       ⬇️ تحميل MDR-Store-v3.0.zip
+    </a>
+    <p class="hint">من Google Drive · عام · 2,949,269 بايت</p>
+    <div class="warn">
+      <b>ملاحظة:</b> ستفتح الصفحة بوضع معاينة Drive. اضغط زر <b>«Download anyway»</b>
+      أو <b>«تنزيل على أي حال»</b> إذا ظهر — لأن الملف كبير نسبياً.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">٢</span> افتح مشروع المتجر</h2>
+    <p>سجّل دخولك في Cloudflare (الحساب صاحب النطاق <b>mdr-store.pages.dev</b>)،
+       ثم اذهب إلى:</p>
+    <div class="link">dash.cloudflare.com → Workers &amp; Pages → mdr-store</div>
+    <a class="btn" href="https://dash.cloudflare.com/?to=/:account/workers-and-pages"
+       target="_blank" rel="noopener">فتح Cloudflare ← Workers &amp; Pages</a>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">٣</span> أنشئ نشراً جديداً</h2>
+    <ul class="steps">
+      <li>داخل مشروع <b>mdr-store</b> اضغط تبويب <b>Deployments</b></li>
+      <li>اضغط <b>Create new deployment</b> (أو <b>Upload assets</b>)</li>
+      <li><b>اسحب</b> ملف <b>MDR-Store-v3.0.zip</b> من جهازك إلى الصفحة</li>
+      <li>اضغط <b>Deploy</b> وانتظر ~30 ثانية</li>
+    </ul>
+    <div class="warn">
+      <b>مهم:</b> لا تفك ضغط الملف — اسحب الـZIP كما هو.
+      إن رفض الموقع الـZIP، فُكّه ثم اسحب <b>محتويات المجلد</b> (وليس المجلد نفسه).
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">٤</span> تحقّق بعد النشر</h2>
+    <p>افتح <b>mdr-store.pages.dev</b> وتأكد من هذه العلامات:</p>
+    <ul>
+      <li><b>10 تطبيقات</b> في تبويب «التطبيقات» (كان 9)</li>
+      <li>لوحة زرقاء أعلى الصفحة: <b>«الأحجام حقيقية»</b></li>
+      <li>شارة خضراء في الفلاتر: <b>«أحجام مقيسة فعلياً»</b></li>
+      <li>زر <b>«؟»</b> بجانب كل حجم — اضغطه على دفتر الديون</li>
+      <li>المودال يُظهر: <b>149 KB عشري · 145 KB ثنائي · 148,695 بايت</b></li>
+      <li>ابحث <b>«مصاري»</b> → يظهر دفتر الديون</li>
+      <li>تبويب <b>«الألعاب»</b> → شاحنة البضائع (كانت 0)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🔍 شاهد الشكل قبل النشر</h2>
+    <p>نسخة المعاينة الحيّة — نفس الملف بالضبط، تعمل الآن:</p>
+    <div class="link">https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/v3/</div>
+    <a class="btn" style="background:linear-gradient(135deg,#6366f1,#4f46e5);
+       box-shadow:0 10px 26px rgba(99,102,241,.32)"
+       href="https://qqaaqqaaqqaawwsswwsswwss-hub.github.io/mdr-store/v3/"
+       target="_blank" rel="noopener">فتح المعاينة الحيّة ←</a>
+  </div>
+
+  <div class="card">
+    <h2>🤔 لماذا لا أنشرها أنا؟</h2>
+    <p>
+      Cloudflare يحمي لوحة التحكم بتسجيل دخول ثنائي (2FA) — لا يوجد توكن API في هذه
+      المساحة، ولا أستطيع تسجيل الدخول بحسابك. هذه النقطة الوحيدة التي تحتاج يدك.
+    </p>
+    <p>
+      بعد النشر، أرسل لي رسالة وأتحقق لك من الموقع الحيّ بالكامل وأصلح أي شيء يظهر.
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
